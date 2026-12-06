@@ -1,0 +1,5 @@
+{
+ "A":{"name":"暖白石墨","note":"基线 · 暖白与灰褐","bg":"#F5F3EF","card":"#FAF9F6","ink":"#30312F","sub":"#706E68","line":"#DEDAD1","accent":"#81786B","wash":"#EAE6DF","struct":"#E6E1D7","accentInk":"#30312F","edge":"#AAABA1"},
+ "B":{"name":"瓷白烟紫","note":"推荐 · 紫色只标重点","bg":"#F7F7F9","card":"#FFFFFF","ink":"#25242A","sub":"#5C5965","line":"#E0DEE8","accent":"#69538A","wash":"#EDE8F5","struct":"#F0EDF4","accentInk":"#5E437D","edge":"#ADABB6"},
+ "C":{"name":"冷白蓝灰","note":"备选 · 更理性、更像工具","bg":"#F4F7F9","card":"#FFFFFF","ink":"#222A32","sub":"#53616E","line":"#DCE4EA","accent":"#47667E","wash":"#E6EEF4","struct":"#ECF1F5","accentInk":"#34536A","edge":"#A2AEB8"}
+}
